@@ -11,16 +11,13 @@ interface EnhancedCert {
   id: string;
   name: string;
   issuer: string;
-  category: 'cloud' | 'data' | 'global' | 'academic';
+  category: 'cloud' | 'global' | 'academic';
   year?: string;
 }
 
 const categorizedCerts: EnhancedCert[] = [
   { id: 'aws',               name: 'AWS Cloud Practitioner',                               issuer: 'Amazon Web Services',                     category: 'cloud',    year: '2026' },
   { id: 'google',       name: 'Google Cloud Data Transformation',     issuer: 'Google Cloud',         category: 'cloud',    year: '2026' },
-  { id: 'tata',         name: 'Data Visualization & Insights',        issuer: 'TATA Forage',          category: 'data',     year: '2026' },
-  { id: 'hp-life',      name: 'Data Science & Strategic Analytics',   issuer: 'HP LIFE Foundation',   category: 'data',     year: '2025' },
-  { id: 'cognos',       name: 'IBM Cognos Analytics Enterprise',      issuer: 'IBM',                  category: 'data',     year: '2025' },
   { id: 'goethe',       name: 'Goethe A1 Language Certificate',       issuer: 'Goethe-Institut German',category: 'global',   year: '2025' },
   { id: 'behindthebug',       name: 'Behind the Bug Technical Hack',                       issuer: 'Chennai Inst of Tech',                    category: 'academic', year: '2025' },
   { id: 'brandblitz',         name: 'Brand Blitz Creative Challenge',                       issuer: 'St. Joseph College',                      category: 'academic', year: '2024' },
@@ -149,7 +146,6 @@ export default function Achievements() {
               {[
                 { id: 'all', label: `All (${categorizedCerts.length})` },
                 { id: 'cloud', label: 'Cloud & AI' },
-                { id: 'data', label: 'Data & Analytics' },
                 { id: 'global', label: 'Global Language' },
                 { id: 'academic', label: 'Competitive' },
               ].map(tab => (

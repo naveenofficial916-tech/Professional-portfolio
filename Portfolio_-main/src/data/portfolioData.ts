@@ -135,11 +135,8 @@ export const leadership = {
 
 export const certifications: Certification[] = [
   { id: 'goethe',      name: 'Goethe A1 Certificate',               issuer: 'Goethe Institut — German' },
-  { id: 'tata',        name: 'Data Visualization',                   issuer: 'TATA Forage' },
-  { id: 'hp-life',     name: 'Data Science & Analytics',             issuer: 'HP LIFE' },
   { id: 'google',      name: 'Google Cloud Data Transformation',      issuer: 'Google Cloud' },
   { id: 'aws',               name: 'AWS Cloud Practitioner',                                   issuer: 'Amazon Web Services' },
-  { id: 'cognos',      name: 'Cognos Analytics',                     issuer: 'IBM' },
   { id: 'brandblitz',        name: 'Brand Blitz',                                              issuer: 'St. Joseph' },
   { id: 'behindthebug',      name: 'Behind the Bug',                                           issuer: 'Chennai Institute of Technology' },
   { id: 'typewriting-senior',name: 'Typewriting English — Senior Grade (45 WPM, Distinction)',  issuer: 'Department of Technical Education, Tamil Nadu' },
